@@ -181,6 +181,37 @@ Apache Maven Shared Utils
 <img src="https://img.shields.io/badge/Merged-8250DF?style=flat-square&logo=github" alt="Merged" />
 </td>
 </tr>
+
+<tr>
+<td>
+<a href="https://github.com/NVIDIA/cudaq-pulse">
+NVIDIA CUDA-Q Pulse
+</a>
+</td>
+<td>
+<a href="https://github.com/NVIDIA/cudaq-pulse/pull/1665">
+#1665 — Fix RPC error handling and duplicate launcher alerts
+</a>
+</td>
+<td>
+<img src="https://img.shields.io/badge/Merged-8250DF?style=flat-square&logo=github" alt="Merged" />
+</td>
+</tr>
+<tr>
+<td>
+<a href="https://github.com/NVIDIA/cudaq-pulse">
+NVIDIA CUDA-Q Pulse
+</a>
+</td>
+<td>
+<a href="https://github.com/NVIDIA/cudaq-pulse/pull/1689">
+#1689 — Fix Pulse Lab test compatibility with Node.js 26
+</a>
+</td>
+<td>
+<img src="https://img.shields.io/badge/Merged-8250DF?style=flat-square&logo=github" alt="Merged" />
+</td>
+</tr>
 </table>
 
 Interested in contributing to developer tooling, JavaScript and TypeScript ecosystems, and open-source infrastructure.
